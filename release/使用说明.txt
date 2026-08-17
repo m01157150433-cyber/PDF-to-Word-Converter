@@ -1,0 +1,8 @@
+ConverterApp 使用说明
+====================
+1. 双击 ConverterApp.exe 即可运行（无需安装 Python）。
+2. 转换器已内置在主程序中；users.json 会在首次运行时自动生成到同目录。
+3. 默认管理员账号：admin / admin123
+4. 普通用户登录后会打开格式转换工具。
+5. Word → PDF 需要本机安装 Microsoft Word。
+6. 分发时只拷贝 ConverterApp.exe 也可以。
